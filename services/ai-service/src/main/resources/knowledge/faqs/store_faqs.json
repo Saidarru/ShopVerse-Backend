@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-1",
+    "question": "How can I check the status of my order?",
+    "answer": "You can check your order status anytime by navigating to the 'Orders' section in your account dashboard. You will see real-time updates as your order transitions from PROCESSING to SHIPPED and DELIVERED.",
+    "category": "Orders"
+  },
+  {
+    "id": "faq-2",
+    "question": "What payment methods does ShopVerse accept?",
+    "answer": "ShopVerse accepts major Credit and Debit Cards (Visa, MasterCard, RuPay), UPI, and Net Banking from major banks through our secure online payment gateway. Cash on Delivery is currently not supported.",
+    "category": "Payments"
+  },
+  {
+    "id": "faq-3",
+    "question": "Can I cancel my order after placing it?",
+    "answer": "You can cancel your order directly from your Orders page if it is currently in PENDING_PAYMENT or CONFIRMED status and has not yet been dispatched for shipping. Once cancelled, reserved stock is restored, and for confirmed orders, a refund request is initiated to your original payment method via our refund workflow.",
+    "category": "Cancellations"
+  },
+  {
+    "id": "faq-4",
+    "question": "How do I request a replacement or return for a delivered product?",
+    "answer": "ShopVerse does not currently offer an automated self-service product return or replacement portal. Eligible unfulfilled orders in PENDING_PAYMENT or CONFIRMED status can be cancelled online. For questions regarding delivered orders, please reach out to ShopVerse Support.",
+    "category": "Returns"
+  },
+  {
+    "id": "faq-5",
+    "question": "Are products on ShopVerse 100% genuine and original?",
+    "answer": "Yes, all products sold on ShopVerse are 100% authentic, brand-new, and sourced directly from certified authorized brand distributors and official manufacturers.",
+    "category": "Products"
+  }
+]

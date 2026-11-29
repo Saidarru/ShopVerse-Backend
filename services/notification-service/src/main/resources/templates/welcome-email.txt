@@ -1,0 +1,20 @@
+Welcome to ShopVerse!
+
+Hello, {{name}}!
+
+Thank you for creating an account with ShopVerse. Your account is now active and ready to use.
+
+Here is what you can do on ShopVerse:
+- Curated Catalogue: Discover premium products with real-time stock levels.
+- Seamless Ordering: Experience fast, secure checkout and easy payment tracking.
+- Instant Updates: Receive timely notifications as your orders are confirmed and shipped.
+
+Get started by visiting:
+{{frontendUrl}}
+
+---
+You received this email because you registered on ShopVerse with this email address.
+If you did not create this account, please disregard this email.
+
+(C) 2026 ShopVerse CommerceAI Platform. All rights reserved.
+

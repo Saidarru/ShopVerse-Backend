@@ -1,0 +1,2 @@
+ALTER TABLE payments ADD version BIGINT NOT NULL DEFAULT 0;
+

@@ -1,0 +1,25 @@
+=======================================================
+               SHOPVERSE ORDER CANCELLED
+=======================================================
+
+Hello {{customerName}},
+
+Your order #{{orderNumber}} has been cancelled.
+Any pre-authorized or captured payment will be automatically refunded to your original payment method.
+
+REASON FOR CANCELLATION:
+{{cancelReason}}
+
+ORDER DETAILS:
+-------------------------------------------------------
+Order Number : #{{orderNumber}}
+Total Amount : {{totalAmount}} {{currency}}
+-------------------------------------------------------
+
+If a payment was captured, the refund was automatically scheduled and typically reflects within 5-7 business days depending on your bank.
+
+Explore other products: {{frontendUrl}}/catalog
+
+=======================================================
+(c) 2026 ShopVerse Microservices Platform. All rights reserved.
+=======================================================

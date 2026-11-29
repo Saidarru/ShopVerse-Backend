@@ -1,0 +1,25 @@
+Hello {{customerName}},
+
+Thank you for your order with ShopVerse! We have received your order and it is now confirmed.
+
+Order Summary:
+----------------------------------------
+Order Number: {{orderNumber}}
+Order Date:   {{orderDate}}
+Status:       {{orderStatus}}
+
+Purchased Items:
+----------------------------------------
+{{itemsPlainText}}
+
+----------------------------------------
+Total Amount:     {{totalAmountFormatted}}
+Shipping Address: {{shippingAddress}}
+
+Track your order status anytime at:
+{{frontendUrl}}/orders/{{orderNumber}}
+
+Best regards,
+The ShopVerse Team
+&copy; 2026 ShopVerse Inc. All rights reserved.
+

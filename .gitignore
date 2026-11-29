@@ -1,0 +1,66 @@
+HELP.md
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Environment & Secrets ###
+.env
+*.env
+*.env.local
+*.local.properties
+application-local.properties
+
+### Application Logs & Reports ###
+logs/
+*.log
+
+### Monitoring (Grafana & Prometheus) ###
+monitoring/
+
+### Local Development, Demo & Verification Scripts ###
+scripts/
+api-tests/
+
+### Local Vector DB & Runtime Artifacts ###
+qdrant.exe
+storage/
+snapshots/
+.qdrant-initialized
+services/ai-service/data/
+
+### Documentation (Keep Only Root README.md) ###
+docs/
+RAG/
+AGENTS.md
+PROJECT_BRIEF.md
+PROJECT_PLAN.md
+return-policy.txt
+ShopVerse_Git_GitHub_Step_by_Step_Handbook.html
